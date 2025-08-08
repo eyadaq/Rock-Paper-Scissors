@@ -4,9 +4,21 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Rock Paper Scissors</title>
+	<link href="style.css" rel="stylesheet">
 </head>
 <body>
-	
+	<div class="finished hiddin">Final Result: </div>
+	<div class="counter playing">Round : 0</div>
+	<div class="result playing">Round result</div>
+	<div class="computerChoise playing">Computer choise is : </div>
+	<div class="buttons playing">
+		<button class="paper" onclick="playGame('paper')">Paper</button>
+		<button class="scissors" onclick="playGame('Scissors')">Scissors</button>
+		<button class="rock" onclick="playGame('Rock')">Rock</button>
+	</div>
+	<div class="playagain">
+		<button class="playagainBtn" onclick="resetGame()">Play Again</button>
+	</div>
 	<script src="./script.js"></script>
 </body>
 </html>
